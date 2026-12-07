@@ -1,0 +1,8 @@
+- color encabezado y pie de pagina ->  rgb(156, 219, 250)
+- color barra lateral -->  rgb(234, 244, 247)
+- color pulsar enlace lateral -->  rgb(0, 57, 75)
+- color tabla productos -->  aliceblue
+- color pulsa tabla productos -->  beige
+- color botón formulario -->  darkgoldenrod
+- color pulsar botón formulario --> aquamarine
+- color al mejor nivel --> rgb(13, 65, 133);

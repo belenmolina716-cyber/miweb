@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0">
+
+    <channel>
+
+        <title>Blog de informática</title>
+
+        <link>blog.html</link>
+
+        <description>
+            Noticias, consejos y novedades de la informática.
+        </description>
+
+        <language>es-ES</language>
+
+        <item>
+
+            <title>Cómo elegir un ordenador gaming</title>
+
+            <link>articulo1.html</link>
+
+            <description>
+                Descubre los componentes necesarios para
+                elegir un buen ordenador gaming.
+            </description>
+
+            <guid>articulo1.html</guid>
+
+            <pubDate>Sun, 06 Dec 2026 10:00:00 +0100</pubDate>
+
+        </item>
+
+        <item>
+
+            <title>Cómo elegir un ordenador portátil</title>
+
+            <link>articulo2.html</link>
+
+            <description>
+                Aprende a elegir un ordenador portátil
+                adaptado a tus necesidades.
+            </description>
+
+            <guid>articulo2.html</guid>
+
+            <pubDate>Sun, 06 Dec 2026 10:00:00 +0100</pubDate>
+
+        </item>
+
+    </channel>
+</rss>
+

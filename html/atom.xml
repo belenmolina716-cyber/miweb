@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<feed xmlns="http://www.w3.org/2005/Atom">
+
+    <title>Blog de informática</title>
+
+    <subtitle>
+        Noticias, consejos y novedades de la informática.
+    </subtitle>
+
+    <link href="blog.html"/>
+
+    <link href="atom.xml"
+          rel="self"/>
+
+    <id>atom.xml</id>
+
+    <updated>2026-12-06T10:00:00+01:00</updated>
+
+    <author>
+        <name>Equipo de informática</name>
+    </author>
+
+    <entry>
+
+        <title>Cómo elegir un ordenador gaming</title>
+
+        <link href="articulo1.html"/>
+
+        <id>articulo1.html</id>
+
+        <updated>2026-12-06T10:00:00+01:00</updated>
+
+        <summary>
+            Descubre los componentes necesarios para
+            elegir un buen ordenador gaming.
+        </summary>
+
+    </entry>
+
+    <entry>
+
+        <title>Cómo elegir un ordenador portátil</title>
+
+        <link href="articulo2.html"/>
+
+        <id>articulo2.html</id>
+
+        <updated>2026-12-06T10:00:00+01:00</updated>
+
+        <summary>
+            Aprende a elegir un ordenador portátil
+            adaptado a tus necesidades.
+        </summary>
+
+    </entry>
+
+</feed>

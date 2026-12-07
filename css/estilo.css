@@ -1,0 +1,457 @@
+/*la siguiente seccion me encargo de darle formato a la parte del header*/
+nav{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    background-color: rgb(0, 80, 120);
+}
+
+nav img{
+    width: 140px;
+    margin-left: 20px;
+}
+/*Fin seccion header*/
+.enlaces{
+    display: flex;
+    margin-left: auto;
+    margin-right: 60px;
+    gap: 50px;
+    font-size: 23px;    
+}
+.enlaces a{
+    font-weight: bold;
+    color:black;
+    text-decoration: none;
+}
+.enlaces a:hover {
+    color: white;
+}
+/*Configuramos la estructura y medidas de la seccion principal*/
+.principal{
+    display: flex;
+    min-height: 600px;
+}
+aside {
+     width: 20%;
+    background-color:  aliceblue;
+}    
+.enlaceslateral {
+    display: flex;
+    background-color: rgb(234, 244, 247);
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+    box-sizing: border-box;
+    }
+aside h2 {
+    color: rgb(5, 0, 0);
+    text-align: center;
+    font-weight: bold;
+    font-size: 32px;
+}
+.enlaceslateral a {
+    background-color: rgb(48, 116, 150);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+.enlaceslateral a:hover{
+    background-color: rgb(0, 80, 120);
+    color: white;
+}
+main {
+    width: 80%;
+    background-color: white;
+    } 
+footer {
+    background-color: rgb(0, 80, 120);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer img {
+    width: 140px;
+}
+/*Diseño de la tabla de productos*/
+.tablaproductos {
+    width: 100%;
+    border-spacing: 15px;
+    }
+.tablaproductos td {
+    width: 33%;
+    text-align: center;
+    background-color: aliceblue;
+    border-radius: 8px;
+    padding: 20px;
+}
+.tablaproductos a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.tablaproductos td:hover {
+    background-color: rgb(211, 234, 254);
+    }
+.contactos {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    align-items: flex-start;
+    }
+/*En la siguiente seccion damos formato al formulario de la pagina de contactos y al iFrame*/
+.formulario {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    gap: 10px;
+    }
+.formulario input,
+.formulario select,
+.formulario textarea {
+    padding: 10px;
+    border: 2px solid #cccccc;
+    border-radius: 5px;
+}
+.formulario button {
+    background-color: aliceblue;
+    color: rgb(0, 0, 0);
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    }
+.formulario button:hover {
+    background-color: rgb(211, 234, 254);
+}
+.ubicacion {
+    width: 50%;
+    }
+.ubicacion iframe {
+    width: 100%;
+    height: 400px;
+    border: none;
+    border-radius: 8px;
+    }
+.ubicacion p {
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    line-height: 1.8;
+}
+/*Damos formato a la tabla de productos destacados de la página principal*/
+.destacados {
+    width: 100%;
+    border-spacing: 15px;
+    }
+.destacados td {
+    width: 33%;
+    text-align: center;
+    background-color: aliceblue;
+    border-radius: 8px;
+    padding: 20px;
+}
+.destacados a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.destacados td:hover {
+    background-color: rgb(211, 234, 254);
+    }
+.bienvenido h3 {
+    margin-left: 12px;
+}
+.bienvenido  {
+    margin-left: 12px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.nivel {
+    display: inline-block;
+    color: rgb(51, 134, 250);
+    border-radius: 15px;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 0,5px;
+}
+.tecnologia {
+    font-size: 24px;
+}
+.titulo {
+    padding: 0px;
+    gap: 0px;
+}
+/*Confeccionamos la pagina del blog y sus articulos*/
+.blogprincipal {
+    display: flex;
+    flex-direction: column;
+}
+.blog {
+    display: flex;
+    padding: 20px;
+    gap: 25px;
+}.introduccion {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 20px;
+}
+.entrada {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px #00000015;
+    text-align: center;
+}
+.entrada img {
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px; 
+}
+.entrada {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px #00000020;
+    flex: 1;
+    min-width: 0;
+    transition: 0.3s;
+}
+.entrada h2 {
+    font-size: 24px;
+    color: #24496c;
+    margin-bottom: 10px;
+}
+.entrada p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 10px 0;
+}
+.entrada .fecha {
+    font-size: 12px;
+    color: gray;
+}
+.entrada a {
+    display: inline-block;
+    background-color: #24496c;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 12px 30px;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+.entrada a:hover {
+    background-color: #16324f;
+}
+.articulo-blog {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #00000020;
+    box-sizing: border-box;
+    display: block;
+}
+.articulo-blog h1 {
+    font-size: 32px;
+    color: #24496c;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.articulo-blog .fecha {
+    font-size: 13px;
+    color: gray;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.articulo-blog .imagen-articulo {
+    width: 70%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+.articulo-blog h2 {
+    font-size: 24px;
+    color: #24496c;
+    text-align: left;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #dddddd;
+    padding-bottom: 8px;
+}
+.articulo-blog p {
+    font-size: 16px;
+    color: #333333;
+    text-align: justify;
+    line-height: 1.7;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+.articulo-blog ul {
+    background-color: #f0f4f8;
+    padding: 20px 40px;
+    border-radius: 8px;
+    text-align: left;
+    list-style-position: outside;
+}
+.articulo-blog li {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+.articulo-blog iframe {
+    width: 80%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    margin: 25px auto;
+    border: none;
+    border-radius: 10px;
+}
+.volver-blog {
+    display: block;
+    width: fit-content;
+    background-color: #24496c;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 30px;
+    border-radius: 6px;
+    margin: 30px auto 10px;
+    transition: 0.3s;
+}
+.volver-blog:hover {
+    background-color: #16324f;
+}
+/*Se da formato a div de la pagina prinipal donde se encuentra la presentacion y el video*/
+.horizontal {
+    display: flex;
+    flex-direction: row;
+    width: 100%;    
+    gap: 20px;
+}
+.titulo {
+    width: 35%;
+    background-color:   aliceblue;
+    border-radius: 8px;
+}
+.video {
+    width: 65%;
+    background-color:  aliceblue;
+    border-radius: 8px;
+}
+.productosdestacados {
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 40px;
+}
+.texto {
+    font-size: 20px;
+}
+.lista {
+    font-size: 20px;
+}
+h3 {
+    display: inline-block;
+    background-color: rgb(0, 80, 120);
+    color: white;
+    border-radius: 15px;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 0,5px;
+    padding: 10px 22px;
+}
+.newsletter {
+    background-color: #eeeeee;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 30px;
+}
+.newsletter h2 {
+    color: #24496c;
+    font-size: 26px;
+}
+.newsletter p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+.formularionewsletter {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.formularionewsletter input {
+    width: 300px;
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.formularionewsletter button {
+    background-color: #24496c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.formularionewsletter button:hover {
+    background-color: #16324f;
+}
+.RSS {
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+}
+.RSS h2 {
+    font-size: 24px;
+    color: #24496c;
+}
+.canales {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+.botonrss {
+    background-color: #ff8000;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.botonatom {
+    background-color: #24496c;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.botonrss:hover {
+    background-color: #cc6600;
+}
+.botonatom:hover {
+    background-color: #16324f;
+}
